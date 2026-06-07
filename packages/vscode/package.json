@@ -3529,7 +3529,7 @@
     "publish:vsce": "bun run generate && vsce publish --no-dependencies"
   },
   "dependencies": {
-    "vscode-languageclient": "^9.0.1",
+    "vscode-languageclient": "^10.0.0",
     "@drskillissue/ganko-shared": "workspace:^",
     "@drskillissue/ganko": "workspace:^"
   },
