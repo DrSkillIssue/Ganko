@@ -52,7 +52,7 @@ jobs:
             typescript-spec: next
             experimental: true
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - uses: ./.github/actions/setup
 
